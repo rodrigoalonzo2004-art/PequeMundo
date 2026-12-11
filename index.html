@@ -3,48 +3,96 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PequeMundo | Inicio</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="PequeMundo: ropa infantil cómoda, moderna y llena de color.">
+  <title>PequeMundo | Moda para pequeños</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <header class="encabezado">
-    <h1>PequeMundo</h1>
-    <p>¡Ropa alegre para pequeños exploradores!</p>
+  <div class="top-strip">✨ Envíos a todo el Perú · Nuevas colecciones cada temporada</div>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="PequeMundo, inicio">
+      <span class="brand-mark">P</span><span>peque<span class="brand-blue">mundo</span><small>MODA INFANTIL</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#inicio">Inicio</a><a href="#categorias">Categorías</a><a href="#productos">Productos</a><a href="#nosotros">Nosotros</a>
+    </nav>
+    <button class="cart-button" id="cartButton" aria-label="Ver carrito" aria-controls="cartOverlay">🛍️ <span>Carrito</span><b id="cartCount">0</b></button>
   </header>
-  <nav class="menu">
-    <a href="index.html">Inicio</a>
-    <a href="productos.html">Nuestros productos</a>
-    <a href="registro.html">Registro</a>
-    <a href="contacto.html">Contacto</a>
-  </nav>
-  <main class="contenedor">
-    <section class="portada">
-      <img src="https://images.pexels.com/photos/6093535/pexels-photo-6093535.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Casaca azul y pantalón azul para niño">
-      <div>
-        <h2>Pequeños momentos, grandes recuerdos</h2>
-        <p>Prendas cómodas y bonitas para acompañar la infancia.</p>
-        <a class="boton" href="productos.html">Ver productos</a>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow">PEQUEÑOS ESTILOS, GRANDES SONRISAS</span>
+        <h1>La aventura de crecer empieza con <em>estilo.</em></h1>
+        <p>Prendas cómodas, bonitas y llenas de alegría para acompañar cada momento de su infancia.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#productos">Ver colección <span>→</span></a><a class="text-link" href="#nosotros">Conócenos</a></div>
+        <div class="hero-note"><span>💙</span> Diseñado para jugar, descubrir y soñar.</div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-blob"></div>
+        <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=900&q=85" alt="Niños disfrutando de su infancia">
+        <div class="floating-tag">Nueva colección <strong>2026</strong></div>
+        <div class="floating-star">✦</div>
       </div>
     </section>
-    <h2>Bienvenidos a PequeMundo</h2>
-    <p>Encuentra ropa para jugar, pasear y disfrutar cada día.</p>
-    <h2>Productos destacados</h2>
-    <section class="productos">
-      <article class="tarjeta">
-        <img src="https://images.pexels.com/photos/15179151/pexels-photo-15179151.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Polo infantil con dinosaurio">
-        <h3>Polo Dinosaurio</h3><p>S/ 35.00</p>
-      </article>
-      <article class="tarjeta">
-        <img src="https://images.pexels.com/photos/6093535/pexels-photo-6093535.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Casaca infantil azul">
-        <h3>Casaca Azul</h3><p>S/ 65.00</p>
-      </article>
-      <article class="tarjeta">
-        <img src="https://images.pexels.com/photos/5560037/pexels-photo-5560037.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Pantalón cargo beige para niño">
-        <h3>Pantalón Cargo Beige</h3><p>S/ 49.00</p>
-      </article>
+
+    <section class="benefits" aria-label="Beneficios">
+      <div><span>🚚</span><p><strong>Envíos seguros</strong><small>Recibe en casa</small></p></div>
+      <div><span>💙</span><p><strong>Comodidad</strong><small>Para cada aventura</small></p></div>
+      <div><span>⭐</span><p><strong>Estilo único</strong><small>Looks para sonreír</small></p></div>
     </section>
-    <a class="boton" href="productos.html">Ver catálogo completo</a>
+
+    <section class="section categories-section" id="categorias">
+      <div class="section-heading"><div><span class="eyebrow">ENCUENTRA SU ESTILO</span><h2>Explora nuestras categorías</h2></div><p>Opciones para cada pequeño momento.</p></div>
+      <div class="category-grid">
+        <button class="category-card category-one" data-category="Polos"><span>👕</span><strong>Polos</strong><small>Para todos los días</small></button>
+        <button class="category-card category-two" data-category="Conjuntos"><span>🧸</span><strong>Conjuntos</strong><small>Looks completos</small></button>
+        <button class="category-card category-three" data-category="Accesorios"><span>🎒</span><strong>Accesorios</strong><small>Detalles especiales</small></button>
+      </div>
+    </section>
+
+    <section class="section products-section" id="productos">
+      <div class="section-heading"><div><span class="eyebrow">SELECCIÓN PEQUEMUNDO</span><h2>Favoritos de la temporada</h2></div><p>Descubre prendas pensadas para acompañar sus aventuras.</p></div>
+      <div class="product-tools">
+        <div class="filter-buttons" id="filterButtons">
+          <button class="filter-btn active" data-filter="Todos">Todos</button><button class="filter-btn" data-filter="Polos">Polos</button><button class="filter-btn" data-filter="Conjuntos">Conjuntos</button><button class="filter-btn" data-filter="Accesorios">Accesorios</button>
+        </div>
+        <label class="search-box">⌕ <input id="searchInput" type="search" placeholder="Buscar producto..." aria-label="Buscar producto"></label>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-message" id="emptyMessage" hidden>No encontramos productos con esa búsqueda.</p>
+    </section>
+
+    <section class="promo-banner">
+      <div><span class="eyebrow">UN MUNDO DE COLOR</span><h2>La infancia se vive mejor<br>con ropa para explorar.</h2><p>Encuentra ese look especial para su próxima aventura.</p><a class="btn btn-light" href="#productos">Descubrir productos →</a></div>
+      <div class="promo-illustration">☁️<span>🧢</span>⭐</div>
+    </section>
+
+    <section class="about-section section" id="nosotros">
+      <div class="about-image"><img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=900&q=85" alt="Niño sonriendo"></div>
+      <div class="about-copy"><span class="eyebrow">HOLA, SOMOS PEQUEMUNDO</span><h2>Un mundo creado para acompañar su crecimiento.</h2><p>Creemos que la ropa infantil debe permitirles jugar, aprender y expresarse con libertad. Por eso reunimos prendas cómodas y diseños alegres para cada día.</p><a class="text-link" href="#productos">Conoce la colección <span>→</span></a></div>
+    </section>
   </main>
-  <footer>© 2026 PequeMundo - Proyecto académico</footer>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#inicio"><span class="brand-mark">P</span><span>peque<span class="brand-blue">mundo</span><small>MODA INFANTIL</small></span></a>
+    <p>PequeMundo · Moda infantil para grandes aventuras.</p><p>© 2026 PequeMundo · Proyecto académico de Diseño Web.</p>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/51902500081?text=Hola%20PequeMundo,%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener" aria-label="Consultar por WhatsApp">☏<span>¿Necesitas ayuda?</span></a>
+
+  <div class="cart-overlay" id="cartOverlay" aria-hidden="true">
+    <div class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <div class="cart-header"><h2 id="cartTitle">Tu carrito</h2><button id="closeCart" aria-label="Cerrar carrito">✕</button></div>
+      <div id="cartItems" class="cart-items"><p class="cart-empty">Tu carrito está esperando una aventura 💙</p></div>
+      <div class="cart-total"><span>Total</span><strong id="cartTotal">S/ 0.00</strong></div>
+      <button class="btn btn-primary checkout-button" id="checkoutButton">Finalizar consulta</button>
+    </div>
+  </div>
+  <script src="js/script.js"></script>
 </body>
 </html>

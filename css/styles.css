@@ -1,0 +1,863 @@
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0
+}
+html{
+  scroll-behavior:smooth
+}
+body{
+  font-family:'Nunito',sans-serif;
+  color:#172b4d;
+  background:#fff;
+  line-height:1.6
+}
+.top-strip{
+  background:#1459b8;
+  color:#fff;
+  text-align:center;
+  padding:8px 16px;
+  font-size:.82rem;
+  font-weight:700;
+  letter-spacing:.2px
+}
+.site-header{
+  height:82px;
+  padding:0 7%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  background:#fff;
+  position:sticky;
+  top:0;
+  z-index:20;
+  box-shadow:0 5px 25px #183b6810
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  text-decoration:none;
+  color:#172b4d;
+  font-weight:900;
+  font-size:1.35rem;
+  line-height:1
+}
+.brand-mark{
+  display:grid;
+  place-items:center;
+  width:43px;
+  height:43px;
+  border-radius:15px;
+  background:#1766cf;
+  color:#fff;
+  font-size:1.5rem;
+  transform:rotate(-7deg)
+}
+.brand-blue{
+  color:#1970df
+}
+.brand small{
+  display:block;
+  font-size:.52rem;
+  letter-spacing:2px;
+  color:#7c8da8;
+  margin-top:5px
+}
+.main-nav{
+  display:flex;
+  gap:34px
+}
+.main-nav a,.text-link{
+  color:#344966;
+  text-decoration:none;
+  font-weight:800;
+  font-size:.94rem;
+  transition:color .25s
+}
+.main-nav a:hover,.text-link:hover{
+  color:#1670dc
+}
+.cart-button{
+  border:0;
+  background:#eef5ff;
+  color:#1459b8;
+  border-radius:30px;
+  padding:11px 16px;
+  font:800 .9rem 'Nunito';
+  cursor:pointer
+}
+.cart-button b{
+  background:#1766cf;
+  color:#fff;
+  border-radius:50%;
+  padding:2px 7px;
+  margin-left:5px
+}
+.menu-toggle{
+  display:none;
+  border:0;
+  background:none;
+  font-size:1.6rem;
+  color:#1459b8
+}
+.hero{
+  padding:70px 8% 65px;
+  display:grid;
+  grid-template-columns:1.05fr .95fr;
+  align-items:center;
+  gap:50px;
+  overflow:hidden;
+  background:linear-gradient(110deg,#f5f9ff 0%,#fff 70%)
+}
+.eyebrow{
+  color:#1670dc;
+  font-size:.72rem;
+  font-weight:900;
+  letter-spacing:2px
+}
+.hero h1{
+  font-size:clamp(2.7rem,5vw,4.6rem);
+  line-height:1.08;
+  letter-spacing:-2px;
+  margin:17px 0 20px;
+  max-width:650px
+}
+.hero h1 em{
+  font-style:normal;
+  color:#1970df
+}
+.hero-copy>p{
+  color:#697b95;
+  max-width:490px;
+  font-size:1.08rem
+}
+.hero-actions{
+  display:flex;
+  align-items:center;
+  gap:27px;
+  margin-top:30px
+}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:16px;
+  text-decoration:none;
+  border:0;
+  border-radius:12px;
+  padding:14px 23px;
+  font:900 .94rem 'Nunito';
+  cursor:pointer;
+  transition:transform .25s,box-shadow .25s,background .25s
+}
+.btn:hover{
+  transform:translateY(-4px);
+  box-shadow:0 12px 25px #1459b833
+}
+.btn-primary{
+  background:#1766cf;
+  color:white
+}
+.btn-primary:hover{
+  background:#0e55b4
+}
+.hero-note{
+  margin-top:35px;
+  color:#7a8ca5;
+  font-size:.85rem;
+  font-weight:700
+}
+.hero-note span{
+  font-size:1.2rem;
+  margin-right:7px
+}
+.hero-art{
+  position:relative;
+  min-height:420px;
+  display:grid;
+  place-items:center
+}
+.hero-art img{
+  width:min(100%,440px);
+  height:420px;
+  object-fit:cover;
+  border-radius:48% 48% 25px 25px;
+  position:relative;
+  z-index:1;
+  box-shadow:0 25px 55px #183b6826;
+  transition:transform .5s
+}
+.hero-art img:hover{
+  transform:scale(1.035) rotate(1deg)
+}
+.hero-blob{
+  position:absolute;
+  width:420px;
+  height:390px;
+  background:#dcecff;
+  border-radius:48% 52% 62% 38%;
+  transform:rotate(-12deg)
+}
+.floating-tag{
+  position:absolute;
+  z-index:2;
+  bottom:35px;
+  left:0;
+  background:#fff;
+  padding:14px 20px;
+  border-radius:15px;
+  box-shadow:0 12px 30px #183b6820;
+  color:#6b7b92;
+  font-size:.8rem
+}
+.floating-tag strong{
+  display:block;
+  color:#1766cf;
+  font-size:1.15rem
+}
+.floating-star{
+  position:absolute;
+  right:3%;
+  top:5%;
+  font-size:3.5rem;
+  color:#ffca55
+}
+.benefits{
+  margin:0 8%;
+  padding:25px 35px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+  background:#fff;
+  border-radius:18px;
+  box-shadow:0 12px 45px #183b6810;
+  position:relative
+}
+.benefits>div{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:13px
+}
+.benefits>div>span{
+  font-size:1.8rem
+}
+.benefits p{
+  display:grid;
+  line-height:1.35
+}
+.benefits strong{
+  font-size:.92rem
+}
+.benefits small{
+  color:#8a9ab0
+}
+.section{
+  padding:95px 8%
+}
+.section-heading{
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  gap:25px;
+  margin-bottom:35px
+}
+.section-heading h2,.about-copy h2{
+  font-size:clamp(1.8rem,3vw,2.7rem);
+  line-height:1.15;
+  margin-top:8px;
+  letter-spacing:-1px
+}
+.section-heading>p{
+  color:#8190a5;
+  max-width:310px;
+  font-size:.92rem
+}
+.category-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px
+}
+.category-card{
+  border:0;
+  border-radius:18px;
+  min-height:190px;
+  padding:25px;
+  text-align:left;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  justify-content:center;
+  cursor:pointer;
+  transition:transform .3s,box-shadow .3s
+}
+.category-card:hover{
+  transform:translateY(-7px);
+  box-shadow:0 15px 30px #183b6818
+}
+.category-card span{
+  font-size:2.5rem;
+  margin-bottom:8px
+}
+.category-card strong{
+  font-size:1.25rem
+}
+.category-card small{
+  color:#6e819b
+}
+.category-one{
+  background:#e9f3ff
+}
+.category-two{
+  background:#edf7ff
+}
+.category-three{
+  background:#f1f0ff
+}
+.products-section{
+  background:#f8fbff
+}
+.product-tools{
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+  align-items:center;
+  margin-bottom:28px
+}
+.filter-buttons{
+  display:flex;
+  gap:9px;
+  flex-wrap:wrap
+}
+.filter-btn{
+  border:1px solid #dce7f5;
+  background:white;
+  color:#6c7d95;
+  padding:9px 17px;
+  border-radius:30px;
+  font:800 .82rem 'Nunito';
+  cursor:pointer;
+  transition:.2s
+}
+.filter-btn:hover,.filter-btn.active{
+  background:#1766cf;
+  color:#fff;
+  border-color:#1766cf
+}
+.search-box{
+  background:white;
+  border:1px solid #e1eaf5;
+  border-radius:30px;
+  padding:8px 15px;
+  color:#1766cf;
+  display:flex;
+  align-items:center;
+  gap:8px
+}
+.search-box input{
+  border:0;
+  outline:0;
+  font:600 .85rem 'Nunito';
+  width:170px;
+  color:#172b4d
+}
+.product-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px
+}
+.product-card{
+  background:#fff;
+  border-radius:17px;
+  overflow:hidden;
+  box-shadow:0 7px 25px #183b680b;
+  transition:transform .3s,box-shadow .3s
+}
+.product-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 17px 35px #183b6818
+}
+.product-image{
+  height:220px;
+  position:relative;
+  overflow:hidden;
+  background:#eaf3ff
+}
+.product-image img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform .5s
+}
+.product-card:hover .product-image img{
+  transform:scale(1.07)
+}
+.product-label{
+  position:absolute;
+  top:13px;
+  left:13px;
+  background:#fff;
+  color:#1766cf;
+  border-radius:20px;
+  padding:5px 10px;
+  font-size:.68rem;
+  font-weight:900
+}
+.product-info{
+  padding:17px
+}
+.product-category{
+  color:#8a9bb0;
+  text-transform:uppercase;
+  font-size:.65rem;
+  letter-spacing:1px;
+  font-weight:900
+}
+.product-info h3{
+  font-size:1rem;
+  margin:4px 0 7px
+}
+.product-bottom{
+  display:flex;
+  justify-content:space-between;
+  align-items:center
+}
+.product-price{
+  font-size:1.05rem;
+  color:#1766cf;
+  font-weight:900
+}
+.add-button{
+  border:0;
+  background:#eaf3ff;
+  color:#1766cf;
+  border-radius:10px;
+  padding:8px 12px;
+  font:900 .8rem 'Nunito';
+  cursor:pointer;
+  transition:.2s
+}
+.add-button:hover{
+  background:#1766cf;
+  color:white
+}
+.empty-message{
+  text-align:center;
+  padding:30px;
+  color:#8190a5
+}
+.promo-banner{
+  margin:0 8% 30px;
+  border-radius:24px;
+  padding:55px 7%;
+  background:linear-gradient(110deg,#1256b1,#2784ed);
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  overflow:hidden
+}
+.promo-banner .eyebrow{
+  color:#bcdcff
+}
+.promo-banner h2{
+  font-size:clamp(1.8rem,3vw,2.7rem);
+  line-height:1.15;
+  margin:12px 0
+}
+.promo-banner p{
+  color:#d7e8ff;
+  margin-bottom:23px
+}
+.btn-light{
+  background:#fff;
+  color:#1459b8
+}
+.promo-illustration{
+  font-size:5rem;
+  letter-spacing:15px;
+  white-space:nowrap;
+  transform:rotate(-8deg)
+}
+.promo-illustration span{
+  font-size:7rem
+}
+.about-section{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:65px
+}
+.about-image{
+  height:370px;
+  border-radius:22px;
+  overflow:hidden
+}
+.about-image img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform .5s
+}
+.about-image:hover img{
+  transform:scale(1.04)
+}
+.about-copy p{
+  color:#788aa2;
+  margin:20px 0 25px;
+  max-width:500px
+}
+.site-footer{
+  padding:35px 8%;
+  background:#102b50;
+  color:#b8c9df;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  font-size:.8rem
+}
+.footer-brand{
+  color:white
+}
+.footer-brand small{
+  color:#9fb5d2
+}
+.whatsapp-float{
+  position:fixed;
+  right:24px;
+  bottom:24px;
+  z-index:30;
+  background:#19b96b;
+  color:white;
+  text-decoration:none;
+  border-radius:40px;
+  padding:13px 18px;
+  display:flex;
+  align-items:center;
+  gap:9px;
+  box-shadow:0 8px 25px #0b784344;
+  font-size:1.25rem;
+  transition:transform .25s
+}
+.whatsapp-float:hover{
+  transform:translateY(-5px)
+}
+.whatsapp-float span{
+  font-size:.78rem;
+  font-weight:900
+}
+.cart-overlay{
+  position:fixed;
+  inset:0;
+  background:#102b5070;
+  z-index:50;
+  display:flex;
+  justify-content:flex-end;
+  opacity:0;
+  visibility:hidden;
+  transition:.3s
+}
+.cart-overlay.open{
+  opacity:1;
+  visibility:visible
+}
+.cart-panel{
+  background:#fff;
+  width:min(420px,100%);
+  height:100%;
+  padding:27px;
+  display:flex;
+  flex-direction:column;
+  transform:translateX(100%);
+  transition:transform .3s
+}
+.cart-overlay.open .cart-panel{
+  transform:translateX(0)
+}
+.cart-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding-bottom:20px;
+  border-bottom:1px solid #e8eef6
+}
+.cart-header h2{
+  font-size:1.5rem
+}
+.cart-header button{
+  border:0;
+  background:#eef5ff;
+  color:#1459b8;
+  border-radius:50%;
+  width:35px;
+  height:35px;
+  cursor:pointer
+}
+.cart-items{
+  flex:1;
+  overflow:auto;
+  padding:18px 0
+}
+.cart-empty{
+  color:#8a9ab0;
+  text-align:center;
+  margin-top:50px
+}
+.cart-item{
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  padding:12px 0;
+  border-bottom:1px solid #edf1f6
+}
+.cart-item strong{
+  display:block
+}
+.cart-item small{
+  color:#1766cf
+}
+.cart-product-info{
+  flex:1
+}
+.quantity-controls{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-top:9px
+}
+.quantity-button{
+  width:27px;
+  height:27px;
+  border:1px solid #dce7f5;
+  border-radius:7px;
+  background:#f3f7fd;
+  color:#1459b8;
+  font-weight:800;
+  cursor:pointer
+}
+.remove-item{
+  border:0;
+  background:none;
+  color:#d65b66;
+  cursor:pointer;
+  font-weight:800
+}
+.cart-total{
+  display:flex;
+  justify-content:space-between;
+  padding:18px 0;
+  font-size:1.1rem
+}
+.cart-total strong{
+  color:#1766cf
+}
+.checkout-button{
+  width:100%
+}
+@media(max-width:900px){
+  .site-header{
+    padding:0 5%
+  }
+  .main-nav{
+    gap:17px
+  }
+  .hero{
+    padding:55px 6%;
+    gap:25px
+  }
+  .hero-art{
+    min-height:340px
+  }
+  .hero-art img{
+    height:340px
+  }
+  .hero-blob{
+    width:330px;
+    height:320px
+  }
+  .section{
+    padding:75px 6%
+  }
+  .product-grid{
+    grid-template-columns:repeat(2,1fr)
+  }
+  .site-footer{
+    padding:30px 6%;
+    flex-wrap:wrap
+  }
+  .promo-banner{
+    margin-left:6%;
+    margin-right:6%
+  }
+}
+@media(max-width:650px){
+  .top-strip{
+    font-size:.7rem
+  }
+  .site-header{
+    height:70px
+  }
+  .brand{
+    font-size:1.15rem
+  }
+  .brand-mark{
+    width:38px;
+    height:38px
+  }
+  .menu-toggle{
+    display:block;
+    margin-left:auto;
+    margin-right:15px
+  }
+  .main-nav{
+    position:absolute;
+    top:70px;
+    left:0;
+    right:0;
+    background:white;
+    display:none;
+    flex-direction:column;
+    gap:0;
+    padding:10px 6% 18px;
+    box-shadow:0 12px 18px #183b6812
+  }
+  .main-nav.open{
+    display:flex
+  }
+  .main-nav a{
+    padding:11px 0;
+    border-bottom:1px solid #eef2f7
+  }
+  .cart-button{
+    padding:9px 11px;
+    font-size:.78rem
+  }
+  .cart-button span{
+    display:none
+  }
+  .hero{
+    grid-template-columns:1fr;
+    padding:48px 6% 40px
+  }
+  .hero h1{
+    font-size:2.8rem
+  }
+  .hero-art{
+    min-height:300px
+  }
+  .hero-art img{
+    height:300px;
+    width:85%
+  }
+  .hero-blob{
+    width:280px;
+    height:280px
+  }
+  .floating-tag{
+    left:3%;
+    bottom:18px
+  }
+  .benefits{
+    margin:0 5%;
+    padding:20px 10px;
+    grid-template-columns:1fr;
+    gap:14px
+  }
+  .benefits>div{
+    justify-content:flex-start;
+    padding-left:15%
+  }
+  .section{
+    padding:65px 6%
+  }
+  .section-heading{
+    display:block
+  }
+  .section-heading>p{
+    margin-top:12px
+  }
+  .category-grid{
+    grid-template-columns:1fr
+  }
+  .category-card{
+    min-height:135px
+  }
+  .product-tools{
+    align-items:stretch;
+    flex-direction:column
+  }
+  .search-box input{
+    width:100%
+  }
+  .product-grid{
+    gap:12px
+  }
+  .product-image{
+    height:165px
+  }
+  .product-info{
+    padding:12px
+  }
+  .product-info h3{
+    font-size:.9rem
+  }
+  .product-price{
+    font-size:.92rem
+  }
+  .add-button{
+    padding:7px 9px
+  }
+  .promo-banner{
+    margin:0 5% 15px;
+    padding:35px 7%
+  }
+  .promo-illustration{
+    font-size:2.8rem;
+    letter-spacing:0
+  }
+  .promo-illustration span{
+    font-size:4rem
+  }
+  .about-section{
+    grid-template-columns:1fr;
+    gap:30px
+  }
+  .about-image{
+    height:280px
+  }
+  .site-footer{
+    flex-direction:column;
+    align-items:flex-start
+  }
+  .whatsapp-float{
+    right:14px;
+    bottom:14px;
+    padding:12px 15px
+  }
+  .whatsapp-float span{
+    display:none
+  }
+}
+/* Mejoras de accesibilidad y uso con teclado. */
+:focus-visible {
+  outline: 3px solid #ffbf47;
+  outline-offset: 3px;
+}
+body.cart-is-open {
+  overflow: hidden;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
